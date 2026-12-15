@@ -1,2 +1,1 @@
-Hello Git
-This is my 6th experiment
+hello git
